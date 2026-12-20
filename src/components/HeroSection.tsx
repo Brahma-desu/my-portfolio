@@ -132,12 +132,12 @@ export default function HeroSection() {
           <div className="bg-gradient-to-r from-purple-500/10 to-pink-500/10 backdrop-blur-sm backdrop-filter p-4 rounded-lg border border-purple-500/20 dark:border-purple-500/10 shadow-sm">
             <p className="text-muted-foreground pl-4 py-2 mb-4 relative">
               <span className="absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-purple-500 to-pink-500 rounded-full"></span>
-              🚀 I am a motivated Full Stack Web Developer with over 3 years of experience in building fast, easy-to-use, and reliable
-                web applications. I work well with both front-end and back-end technologies and have experience creating AI
-                powered web apps using AI Modules. I also understand Prompt Engineering, which helps me build more accurate
-                and useful applications. I enjoy solving problems, improving systems, and making sure users have a great experience.
-                I am looking for a role in a modern company where I can grow my skills and help build new and exciting web or
-                AI-powered projects.
+              🚀 Salesforce Developer with 4+ years of experience delivering scalable CRM solutions across Sales Cloud, Service Cloud, and
+                  Experience Cloud. Skilled in Apex, Lightning Web Components, SOQL, Flow, Triggers, and REST API integrations. Built
+                  custom applications, automated business processes, and optimized application performance. Worked with large data
+                  volumes using Batch Apex and Queueable Apex. Designed role-based security models and implemented trigger-handler
+                  frameworks to ensure maintainable, bulkified code. Integrated third-party systems like Twilio and Zoom to streamline
+                  workflows. Experienced in collaborating with business stakeholders, QA, and development teams in Agile environments.
             </p>
           </div>
         </MotionWrapper>
